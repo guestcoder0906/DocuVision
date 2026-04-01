@@ -1,0 +1,5 @@
+{
+  "name": "DocuVision AI",
+  "description": "A highly accurate, dynamic OCR converter that transforms images and PDFs into formatted Word documents using Gemini 3.1 Flash Lite.",
+  "requestFramePermissions": []
+}
